@@ -1,0 +1,50 @@
+[
+    {
+        "Nome": "João Silva",
+        "E-mail": "joao.silva@email.com",
+        "Endereço": "Rua das Flores, 123",
+        "Cargo": "Analista de Sistemas",
+        "Salário Base": 3000,
+        "Dias Trabalhados": 25,
+        "Desconto": 200,
+        "Salário a Receber": 2500,
+        "Valor Final": 2300,
+        "Folga": "Domingo"
+    },
+    {
+        "Nome": "Maria Oliveira",
+        "E-mail": "maria.oliveira@email.com",
+        "Endereço": "Avenida Central, 450",
+        "Cargo": "Assistente Administrativa",
+        "Salário Base": 2200,
+        "Dias Trabalhados": 28,
+        "Desconto": 150,
+        "Salário a Receber": 2053.33,
+        "Valor Final": 1903.33,
+        "Folga": "Sábado"
+    },
+    {
+        "Nome": "Carlos Mendes",
+        "E-mail": "carlos.mendes@email.com",
+        "Endereço": "Rua das Palmeiras, 87",
+        "Cargo": "Programador",
+        "Salário Base": 3800,
+        "Dias Trabalhados": 30,
+        "Desconto": 300,
+        "Salário a Receber": 3800,
+        "Valor Final": 3500,
+        "Folga": "Quarta-feira"
+    },
+    {
+        "Nome": "Ana Rodrigues",
+        "E-mail": "ana.rodrigues@email.com",
+        "Endereço": "Travessa Sol Nascente, 19",
+        "Cargo": "Designer Gráfica",
+        "Salário Base": 2800,
+        "Dias Trabalhados": 27,
+        "Desconto": 100,
+        "Salário a Receber": 2520,
+        "Valor Final": 2420,
+        "Folga": "Segunda-feira"
+    }
+]
